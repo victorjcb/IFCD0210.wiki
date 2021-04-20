@@ -44,7 +44,7 @@
 <a href="#" title="enlace desactivado">Aqui no hay nada para ti.</a>
 
 
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<br>
 
 <footer id="footer">Pie de pagina</footer>
 ***
