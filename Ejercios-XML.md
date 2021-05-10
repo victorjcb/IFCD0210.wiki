@@ -1,28 +1,12 @@
 **# Ejercicio XML 1**
 <?xml version="1.0" encoding="UTF-8" ?>
-<!---Ejemplo entidad museo---->
-<museo>
-	<nombre>Museo Moderno</nombre>
-	<contacto>
-		<direccion>Avda Importante</direccion>
-		<telefono>987987987</telefono>
-		<cp>24008</cp>
-	</contacto>
-	<coleccion>
-	<item>
-	<titulo>Bodegon</titulo>
-	<tipo>pintura</tipo>
-	<codigo>pint0011s</codigo>
-	<descripcion>Ejemplo Renacentista</descripcion>
-	</item>
-	</coleccion>
-</museo>
+<!--
 <museo>
 	<nombre>Museo de Leon</nombre>
 	<contacto>
-		<direccion>Pza. Santo Domingo</direccion>
-		<telefono>987000001/telefono>
-		<cp>24001</cp>
+	<direccion>Pza. Santo Domingo</direccion>
+	<telefono>987000001/telefono>
+	<cp>24001</cp>
 	</contacto>
 	<coleccion>
 	<item>
@@ -36,9 +20,9 @@
 <museo>
 	<nombre>Museo Catedral</nombre>
 	<contacto>
-		<direccion>Pza. de la Regla</direccion>
-		<telefono>987000002</telefono>
-		<cp>24003</cp>
+	<direccion>Pza. de la Regla</direccion>
+	<telefono>987000002</telefono>
+	<cp>24003</cp>
 	</contacto>
 	<coleccion>
 	<item>
@@ -116,6 +100,6 @@
 <aficion>Fotografia</aficion>
 </aficiones>
 </alumno>
-
+---->
 ***
 
