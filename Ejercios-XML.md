@@ -1,6 +1,6 @@
 **# Ejercicio XML 1**
 <?xml version="1.0" encoding="UTF-8" ?>
-<!----
+
 <museo>
 	<nombre>Museo de Leon</nombre>
 	<contacto>
@@ -81,7 +81,7 @@
 	</item>
 	</coleccion>
 </museo>
----->
+
 ***
 **# Ejercicio XML 2**
 <?xml version="1.0" encoding="UTF-8" ?>
