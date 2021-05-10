@@ -105,7 +105,7 @@
 <alumno>
 <nombre>Victor</nombre>
 <apellido1>Cuesta</apellido1>
-<apellido2>LBaz</apellido2>
+<apellido2>Baz</apellido2>
 <!--- femenino | masculino ---->
 <sexo>masculino</sexo>
 <!---ballicherato | fp | universidad---->
